@@ -15,8 +15,10 @@ public class StartServlet extends HttpServlet {
     protected void doGet(HttpServletRequest req, HttpServletResponse resp)
             throws IOException {
         try {
+
             req.setAttribute("sceneTitle", "Втрачена пам'ять");
             req.getRequestDispatcher("/start.jsp").forward(req, resp);
+
         } catch (Exception e) {
             resp.getWriter().println("Помилка: " + e.getMessage());
         }
